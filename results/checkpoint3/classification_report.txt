@@ -1,0 +1,33 @@
+                         precision    recall  f1-score   support
+
+         baby_back_ribs      0.857     0.836     0.846       250
+           deviled_eggs      0.955     0.928     0.941       250
+         fish_and_chips      0.869     0.872     0.870       250
+             fried_rice      0.866     0.904     0.885       250
+grilled_cheese_sandwich      0.822     0.884     0.852       250
+                 hummus      0.880     0.848     0.864       250
+    macaroni_and_cheese      0.870     0.880     0.875       250
+               pad_thai      0.870     0.940     0.904       250
+                 paella      0.899     0.856     0.877       250
+            peking_duck      0.867     0.860     0.863       250
+                  pizza      0.876     0.932     0.903       250
+              pork_chop      0.787     0.768     0.777       250
+   pulled_pork_sandwich      0.799     0.780     0.789       250
+                  ramen      0.951     0.936     0.944       250
+                ravioli      0.753     0.756     0.754       250
+                 samosa      0.895     0.852     0.873       250
+    spaghetti_bolognese      0.955     0.928     0.941       250
+           spring_rolls      0.900     0.860     0.879       250
+      french_onion_soup      0.899     0.888     0.893       250
+          chicken_wings      0.884     0.916     0.900       250
+                falafel      0.887     0.876     0.881       250
+           french_fries      0.864     0.944     0.902       250
+              hamburger      0.807     0.820     0.813       250
+                hot_dog      0.900     0.860     0.879       250
+                lasagna      0.808     0.776     0.792       250
+            onion_rings      0.919     0.952     0.935       250
+                poutine      0.901     0.876     0.888       250
+
+               accuracy                          0.871      6750
+              macro avg      0.872     0.871     0.871      6750
+           weighted avg      0.872     0.871     0.871      6750

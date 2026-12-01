@@ -1,0 +1,401 @@
+{
+  "classes": [
+    "baby_back_ribs",
+    "deviled_eggs",
+    "fish_and_chips",
+    "fried_rice",
+    "grilled_cheese_sandwich",
+    "hummus",
+    "macaroni_and_cheese",
+    "pad_thai",
+    "paella",
+    "peking_duck",
+    "pizza",
+    "pork_chop",
+    "pulled_pork_sandwich",
+    "ramen",
+    "ravioli",
+    "samosa",
+    "spaghetti_bolognese",
+    "spring_rolls",
+    "french_onion_soup",
+    "chicken_wings",
+    "falafel",
+    "french_fries",
+    "hamburger",
+    "hot_dog",
+    "lasagna",
+    "onion_rings",
+    "poutine"
+  ],
+  "split_sizes": {
+    "fit": 18225,
+    "val": 2025,
+    "test": 6750
+  },
+  "best_val_accuracy": 0.8528395061728395,
+  "best_epoch": 13,
+  "epochs_run": 13,
+  "test_accuracy": 0.8714074074074074,
+  "test_macro_f1": 0.8712238301773895,
+  "checkpoint2_baseline": {
+    "test_accuracy": 0.712,
+    "test_macro_f1": 0.7111299713864982
+  },
+  "top_confusions": [
+    {
+      "true": "pulled_pork_sandwich",
+      "predicted": "hamburger",
+      "count": 19
+    },
+    {
+      "true": "lasagna",
+      "predicted": "ravioli",
+      "count": 16
+    },
+    {
+      "true": "pork_chop",
+      "predicted": "baby_back_ribs",
+      "count": 14
+    },
+    {
+      "true": "baby_back_ribs",
+      "predicted": "pork_chop",
+      "count": 12
+    },
+    {
+      "true": "ravioli",
+      "predicted": "pizza",
+      "count": 12
+    },
+    {
+      "true": "ravioli",
+      "predicted": "lasagna",
+      "count": 11
+    },
+    {
+      "true": "pulled_pork_sandwich",
+      "predicted": "grilled_cheese_sandwich",
+      "count": 10
+    },
+    {
+      "true": "samosa",
+      "predicted": "spring_rolls",
+      "count": 9
+    }
+  ],
+  "per_class": [
+    {
+      "dish": "baby_back_ribs",
+      "precision": 0.8565573770491803,
+      "recall": 0.836,
+      "f1": 0.8461538461538461,
+      "support": 250
+    },
+    {
+      "dish": "deviled_eggs",
+      "precision": 0.9547325102880658,
+      "recall": 0.928,
+      "f1": 0.9411764705882353,
+      "support": 250
+    },
+    {
+      "dish": "fish_and_chips",
+      "precision": 0.8685258964143426,
+      "recall": 0.872,
+      "f1": 0.8702594810379242,
+      "support": 250
+    },
+    {
+      "dish": "fried_rice",
+      "precision": 0.8659003831417624,
+      "recall": 0.904,
+      "f1": 0.8845401174168297,
+      "support": 250
+    },
+    {
+      "dish": "grilled_cheese_sandwich",
+      "precision": 0.8215613382899628,
+      "recall": 0.884,
+      "f1": 0.8516377649325626,
+      "support": 250
+    },
+    {
+      "dish": "hummus",
+      "precision": 0.8796680497925311,
+      "recall": 0.848,
+      "f1": 0.8635437881873728,
+      "support": 250
+    },
+    {
+      "dish": "macaroni_and_cheese",
+      "precision": 0.8695652173913043,
+      "recall": 0.88,
+      "f1": 0.8747514910536779,
+      "support": 250
+    },
+    {
+      "dish": "pad_thai",
+      "precision": 0.8703703703703703,
+      "recall": 0.94,
+      "f1": 0.9038461538461539,
+      "support": 250
+    },
+    {
+      "dish": "paella",
+      "precision": 0.8991596638655462,
+      "recall": 0.856,
+      "f1": 0.8770491803278688,
+      "support": 250
+    },
+    {
+      "dish": "peking_duck",
+      "precision": 0.8669354838709677,
+      "recall": 0.86,
+      "f1": 0.8634538152610441,
+      "support": 250
+    },
+    {
+      "dish": "pizza",
+      "precision": 0.8759398496240601,
+      "recall": 0.932,
+      "f1": 0.9031007751937985,
+      "support": 250
+    },
+    {
+      "dish": "pork_chop",
+      "precision": 0.7868852459016393,
+      "recall": 0.768,
+      "f1": 0.7773279352226721,
+      "support": 250
+    },
+    {
+      "dish": "pulled_pork_sandwich",
+      "precision": 0.7991803278688525,
+      "recall": 0.78,
+      "f1": 0.7894736842105263,
+      "support": 250
+    },
+    {
+      "dish": "ramen",
+      "precision": 0.9512195121951219,
+      "recall": 0.936,
+      "f1": 0.9435483870967742,
+      "support": 250
+    },
+    {
+      "dish": "ravioli",
+      "precision": 0.7529880478087649,
+      "recall": 0.756,
+      "f1": 0.7544910179640718,
+      "support": 250
+    },
+    {
+      "dish": "samosa",
+      "precision": 0.8949579831932774,
+      "recall": 0.852,
+      "f1": 0.8729508196721312,
+      "support": 250
+    },
+    {
+      "dish": "spaghetti_bolognese",
+      "precision": 0.9547325102880658,
+      "recall": 0.928,
+      "f1": 0.9411764705882353,
+      "support": 250
+    },
+    {
+      "dish": "spring_rolls",
+      "precision": 0.899581589958159,
+      "recall": 0.86,
+      "f1": 0.8793456032719836,
+      "support": 250
+    },
+    {
+      "dish": "french_onion_soup",
+      "precision": 0.8987854251012146,
+      "recall": 0.888,
+      "f1": 0.8933601609657947,
+      "support": 250
+    },
+    {
+      "dish": "chicken_wings",
+      "precision": 0.8841698841698842,
+      "recall": 0.916,
+      "f1": 0.899803536345776,
+      "support": 250
+    },
+    {
+      "dish": "falafel",
+      "precision": 0.8866396761133604,
+      "recall": 0.876,
+      "f1": 0.8812877263581489,
+      "support": 250
+    },
+    {
+      "dish": "french_fries",
+      "precision": 0.8644688644688645,
+      "recall": 0.944,
+      "f1": 0.9024856596558317,
+      "support": 250
+    },
+    {
+      "dish": "hamburger",
+      "precision": 0.8070866141732284,
+      "recall": 0.82,
+      "f1": 0.8134920634920635,
+      "support": 250
+    },
+    {
+      "dish": "hot_dog",
+      "precision": 0.899581589958159,
+      "recall": 0.86,
+      "f1": 0.8793456032719836,
+      "support": 250
+    },
+    {
+      "dish": "lasagna",
+      "precision": 0.8083333333333333,
+      "recall": 0.776,
+      "f1": 0.7918367346938775,
+      "support": 250
+    },
+    {
+      "dish": "onion_rings",
+      "precision": 0.918918918918919,
+      "recall": 0.952,
+      "f1": 0.9351669941060904,
+      "support": 250
+    },
+    {
+      "dish": "poutine",
+      "precision": 0.9012345679012346,
+      "recall": 0.876,
+      "f1": 0.8884381338742393,
+      "support": 250
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "phase": "head",
+      "train_loss": 2.0982812566717954,
+      "train_acc": 0.5222496570644719,
+      "val_loss": 1.6595991688010134,
+      "val_acc": 0.662716049382716
+    },
+    {
+      "epoch": 2,
+      "phase": "head",
+      "train_loss": 1.657011162708162,
+      "train_acc": 0.6552537722908093,
+      "val_loss": 1.56120022467625,
+      "val_acc": 0.702716049382716
+    },
+    {
+      "epoch": 3,
+      "phase": "head",
+      "train_loss": 1.5815630834485277,
+      "train_acc": 0.6842249657064472,
+      "val_loss": 1.5287573843826483,
+      "val_acc": 0.7111111111111111
+    },
+    {
+      "epoch": 4,
+      "phase": "finetune",
+      "train_loss": 1.4800035062771602,
+      "train_acc": 0.7221947873799726,
+      "val_loss": 1.3150529173862786,
+      "val_acc": 0.7990123456790124
+    },
+    {
+      "epoch": 5,
+      "phase": "finetune",
+      "train_loss": 1.1953145353882402,
+      "train_acc": 0.8290809327846365,
+      "val_loss": 1.2528071226897064,
+      "val_acc": 0.8098765432098766
+    },
+    {
+      "epoch": 6,
+      "phase": "finetune",
+      "train_loss": 1.059738196535202,
+      "train_acc": 0.8837860082304527,
+      "val_loss": 1.22838866316242,
+      "val_acc": 0.814320987654321
+    },
+    {
+      "epoch": 7,
+      "phase": "finetune",
+      "train_loss": 0.9679177287347687,
+      "train_acc": 0.9225788751714677,
+      "val_loss": 1.2077763583336347,
+      "val_acc": 0.8385185185185186
+    },
+    {
+      "epoch": 8,
+      "phase": "finetune",
+      "train_loss": 0.9023211402723001,
+      "train_acc": 0.948477366255144,
+      "val_loss": 1.1937458770657763,
+      "val_acc": 0.8345679012345679
+    },
+    {
+      "epoch": 9,
+      "phase": "finetune",
+      "train_loss": 0.8515426269153181,
+      "train_acc": 0.9680109739368998,
+      "val_loss": 1.17524574674206,
+      "val_acc": 0.8414814814814815
+    },
+    {
+      "epoch": 10,
+      "phase": "finetune",
+      "train_loss": 0.8185015877218731,
+      "train_acc": 0.9786008230452675,
+      "val_loss": 1.1592660245777648,
+      "val_acc": 0.8434567901234568
+    },
+    {
+      "epoch": 11,
+      "phase": "finetune",
+      "train_loss": 0.7943150289232022,
+      "train_acc": 0.9852400548696845,
+      "val_loss": 1.1474745879349886,
+      "val_acc": 0.8498765432098765
+    },
+    {
+      "epoch": 12,
+      "phase": "finetune",
+      "train_loss": 0.7809069088489757,
+      "train_acc": 0.9899039780521262,
+      "val_loss": 1.1424893475756233,
+      "val_acc": 0.851358024691358
+    },
+    {
+      "epoch": 13,
+      "phase": "finetune",
+      "train_loss": 0.7745625422357368,
+      "train_acc": 0.9910013717421124,
+      "val_loss": 1.1400171089172364,
+      "val_acc": 0.8528395061728395
+    }
+  ],
+  "hyperparameters": {
+    "head_epochs": 3,
+    "ft_epochs": 10,
+    "batch_size": 64,
+    "head_lr": 0.001,
+    "backbone_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "label_smoothing": 0.1,
+    "val_fraction": 0.1,
+    "patience": 4,
+    "num_workers": 0,
+    "backbone": "resnet18",
+    "weights": "ImageNet-1K DEFAULT",
+    "optimizer": "AdamW",
+    "schedule": "cosine (phase 2)",
+    "random_state": 42
+  }
+}
