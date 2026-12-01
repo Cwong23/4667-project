@@ -30,6 +30,7 @@ def load_backbone(device: torch.device):
 
 @torch.no_grad()
 def embed(image_path: Path, backbone, transform, device) -> np.ndarray:
+    # convert image to tensor
     image = Image.open(image_path).convert("RGB")
     x = transform(image).unsqueeze(0).to(device)
     return backbone(x).cpu().numpy().astype(np.float32)
@@ -65,6 +66,7 @@ def main(image: Path, model_path: Path, calories_path: Path, top_k: int, grams: 
             f"classifier not found: {model_path}\n"
             "Run scripts/checkpoint2_baseline.py first to train and save it.")
 
+    # load model
     saved = joblib.load(model_path)
     clf, classes = saved["clf"], saved["classes"]
     table = {row["food_item"]: row
@@ -74,6 +76,7 @@ def main(image: Path, model_path: Path, calories_path: Path, top_k: int, grams: 
                           else "mps" if torch.backends.mps.is_available() else "cpu")
     backbone, transform = load_backbone(device)
 
+    # predict
     proba = clf.predict_proba(embed(image, backbone, transform, device))[0]
     top = np.argsort(-proba)[:top_k]
 

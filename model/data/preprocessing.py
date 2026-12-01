@@ -5,12 +5,6 @@ from pathlib import Path
 
 import click
 
-"""
-
-80/20 split
-
-"""
-
 
 DATA_DIR = Path(__file__).resolve().parent
 DEFAULT_IMAGES = DATA_DIR / "food-101" / "images"

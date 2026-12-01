@@ -1,3 +1,7 @@
+"""
+Pulls dataset so we can easily access it across machines
+"""
+
 import json
 from pathlib import Path
 

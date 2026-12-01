@@ -1,3 +1,7 @@
+"""
+Compares the images directory and the food calories dataset to get the intesection of the two
+"""
+
 import json
 import re
 import shutil
@@ -43,8 +47,7 @@ def resolve_duplicates(foods, strategy):
 @click.option("--images-dir", type=click.Path(file_okay=False, path_type=Path),
               default=DEFAULT_IMAGES, show_default=True, help="Food-101 images directory.")
 @click.option("--on-duplicate", type=click.Choice(["first", "last", "average", "error"]),
-              default="error", show_default=True,
-              help="How to handle multiple entries with the same normalized name.")
+              default="error", show_default=True)
 @click.option("--dry-run", is_flag=True, help="Show what would change without modifying anything.")
 @click.option("--yes", "-y", is_flag=True, help="Apply changes without asking for confirmation.")
 @click.option("--no-backup", is_flag=True, help="Don't write a .bak copy before overwriting the JSON.")

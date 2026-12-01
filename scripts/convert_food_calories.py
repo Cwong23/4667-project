@@ -7,6 +7,7 @@ import json
 import re
 
 
+# clean names
 def fix_unicode_escapes(text):
     if not text:
         return text
@@ -29,6 +30,7 @@ def fix_unicode_escapes(text):
     return text
 
 
+# maps a csv row to json and clean data
 def convert_nutrition_csv_to_json(csv_file_path, json_file_path):
     data = []
 
